@@ -21,6 +21,23 @@
   - 英文看不懂的段落，复制给 AI 翻译 + 用生活例子解释，再把自己的理解记进 `notes/`。
 - 付费参考（可选，去图书馆借，不用买）：《网络安全原理与实践》，陈兵等，清华大学出版社，2025 年 9 月，ISBN 9787302696124。
 
+### 免费练习平台（按顺序来，别同时开一堆）
+
+1. **OverTheWire Bandit** — 先练 Linux 命令行，SSH 登录一关一关找密码，完全免费，不用注册。入口命令：`ssh bandit0@bandit.labs.overthewire.org -p 2220`，初始密码 `bandit0`。
+2. **攻防世界（XCTF）** — 中文，有新手/进阶/高手分区，免费。https://adworld.xctf.org.cn/home/index
+3. **NSSCTF** — 中文，免费，有提示系统和题单，适合专项补弱。https://www.nssctf.cn/index
+4. **PortSwigger Web Security Academy** — Web 安全最强的免费课，每个漏洞都有讲解 + 在线实验（SQL 注入、XSS、CSRF、SSRF 等），英文。https://portswigger.net/web-security
+5. **picoCTF** — 卡内基梅隆大学做的，免费，题目对新手友好，有浏览器终端不用装环境。https://picoctf.org
+6. **TryHackMe 免费房间** — 引导式学习对新手最友好，但免费版每天浏览器机器时间有限，很多完整路径要付费，只刷标 free 的房间。https://tryhackme.com
+7. **BUUCTF** — 中文，免费，历年大赛真题复现，题库全，难度跨度大，适合后面刷。https://buuoj.cn/
+
+### 中文知识库（查概念用）
+
+- **CTF Wiki** — 中文 CTF 知识库，覆盖各方向基础到进阶。https://ctf-wiki.org
+- **Hello CTF** — 中文 CTF 入门教程和平台指南。https://hello-ctf.com/hc-start/
+
+> 规矩：只在这些练习平台和自己拥有的设备/虚拟机上测试，不碰真实网站和别人的系统。
+
 ## 怎么用 AI 帮我学
 
 AI 当助教，不当替身。每学一节，按这个顺序用：
