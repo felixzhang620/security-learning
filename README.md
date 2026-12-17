@@ -6,12 +6,20 @@
 
 - Cisco Networking Academy《网络安全简介》（Introduction to Cybersecurity）
 
-## 参考书
+## 免费学习资源
 
-- 《网络安全原理与实践》— 陈兵、赵彦超、钱红燕、方黎明、胡峰，清华大学出版社，2025 年 9 月出版，ISBN 9787302696124，定价 59 元。
-  - 全书 8 章：网络安全基础、常见网络攻击技术（木马、口令、缓冲区溢出、拒绝服务、APT 等）、身份认证、防火墙、VPN、入侵检测（IDS）、区块链与分布式系统安全、安全管理。
-  - 选它的原因：近两年出的新书，中文教材，适合本专科入门；不只讲原理，还配网络安全虚拟仿真实验平台验证，和 Cisco 课程能互相印证。
-  - 出版社页面：http://www.tup.tsinghua.edu.cn/booksCenter/book_10169101.html
+不用买书，先用免费的：
+
+- **中文免费课程：《网络安全-应用技术与工程实践》**（北京理工大学，学堂在线）
+  - 系统梳理网络空间安全技术体系：加密认证、防火墙与入侵检测、云计算、物联网和区块链安全，强调工程实践。
+  - 入口：https://www.classcentral.com/course/xuetangx-375160
+- **免费开放教材（英文 PDF）：*Cybersecurity: Theory, Practice, and Ethics***
+  - Devharsh Trivedi 著，2026 年版，CC BY 4.0 开放授权，可免费下载、打印自学。
+  - 内容：基础、密码学、网络、攻防、数字取证、应急响应、隐私与法律等。
+  - 在线版：https://book.com.puter.tips/intro.html
+  - PDF 下载：https://zenodo.org/records/20576491/files/Cybersecurity_Theory_Practice_Ethics.pdf?download=1
+  - 英文看不懂的段落，复制给 AI 翻译 + 用生活例子解释，再把自己的理解记进 `notes/`。
+- 付费参考（可选，去图书馆借，不用买）：《网络安全原理与实践》，陈兵等，清华大学出版社，2025 年 9 月，ISBN 9787302696124。
 
 ## 怎么用 AI 帮我学
 
